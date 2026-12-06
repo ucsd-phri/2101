@@ -305,7 +305,7 @@ let close_enough_on = 0;
   var dataToServer = {
     'id': jsPsych.data.getURLVariable('id'),
     'experimenter': 'Ethan',
-    'experimentName': 'contexto_pilot_v3',
+    'experimentName': 'USD_EC_contexto',
     'curData': curData
   }; 
 
@@ -316,14 +316,15 @@ let close_enough_on = 0;
 //   ).fail(function(data) { 
 // 	});      
 // };
- $.post("https://bradylab.ucsd.edu/turk/save.php",
+ $.post("https://hurwitz.ucsd.edu/save.php",
     dataToServer,
     FunctionWhenDoneSaving
   ).fail(FunctionWhenDoneSaving);
 };
 
 function FunctionWhenDoneSaving() {
-	var urlToRedirect = "https://ucsd.sona-systems.com/webstudy_credit.aspx?experiment_id=2485&credit_token=9b9dcefb1ffb41e28f0dc8810db3abe9&survey_code=" + jsPsych.data.getURLVariable('id');
+	// var urlToRedirect = "https://ucsd.sona-systems.com/webstudy_credit.aspx?experiment_id=2485&credit_token=9b9dcefb1ffb41e28f0dc8810db3abe9&survey_code=" + jsPsych.data.getURLVariable('id');
+	var urlToRedirect = "https://www.google.com";	
        window.location.href = urlToRedirect;
       };	    
 </script>
